@@ -18,6 +18,6 @@
 # You must follow these programming rules for each model file:
 1. Model validation should be defined as a [string => string] array and each value set as a regex string rather than its second alternative.
 
-#You must follow these rules for the management of the repository:
+# You must follow these rules for the management of the repository:
 1. Every commit must have a comment that clearly explains the functionality that is being implemented.
 2. Every **pull** request must be required **24h** before the weekly meeting.
