@@ -17,6 +17,7 @@
 
 ### You must follow these programming rules for each model file:
 1. Model validation should be defined as a [string => string] array and each value set as a regex string rather than its second alternative.
+2. Every migrate must do it in a specific file that must contain in its name the date.
 
 ### You must follow these rules for the management of the repository:
 1. Every commit must have a comment that clearly explains the functionality that is being implemented.
